@@ -1,0 +1,17 @@
+{
+  "name": "Blog Node.js + MySQL",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "Blog (app.js)", "onAutoForward": "openPreview" }
+  },
+  "postCreateCommand": "npm install",
+  "postAttachCommand": "echo 'Rode: node app.js  (o MySQL já está no serviço db com o banco/Blog.sql importado)'",
+  "customizations": {
+    "vscode": {
+      "extensions": ["DigitalBrain.ejs-language-support"]
+    }
+  }
+}

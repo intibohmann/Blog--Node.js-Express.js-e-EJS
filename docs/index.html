@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Blog — demo</title>
+  <meta name="description" content="Demo estática do blog em Node.js, Express.js, EJS e MySQL.">
+  <meta name="color-scheme" content="dark">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="faixa" role="note">
+    <span>Demo estática — os dados ficam salvos só no seu navegador. Código original em Node.js + MySQL:
+      <a href="https://github.com/intibohmann/Blog--Node.js-Express.js-e-EJS" target="_blank" rel="noopener">ver no GitHub</a></span>
+    <button type="button" id="restaurar" class="btn btn-fantasma btn-pequeno">Restaurar exemplos</button>
+  </div>
+
+  <header class="topo">
+    <a href="#/" class="marca">Meu Blog</a>
+    <a href="#/novo" class="btn btn-primario">+ Novo Post</a>
+  </header>
+
+  <main id="app" class="container" tabindex="-1" aria-live="polite"></main>
+
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
